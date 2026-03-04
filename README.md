@@ -19,6 +19,5 @@ Currently exploring **Software Engineering, AI-based systems, and Web Developmen
 ### A Bit About Me
 
 - 🎓 B.Tech CSE (CGPA: 8.39)  
-- 🚀 Built a real-time Cyber Harassment Detection System  
-- 🌾 Developed a Mini Paddy Dryer (30% faster drying)  
+- 🚀 Built a Agri Shield: Smart pest Management  
 - 📫 deejunaik1211@gmail.com  
